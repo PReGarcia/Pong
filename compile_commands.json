@@ -1,0 +1,50 @@
+[
+  {
+    "arguments": [
+      "/usr/bin/g++",
+      "-c",
+      "-std=c++17",
+      "-Wall",
+      "-Wno-missing-braces",
+      "-Iinclude",
+      "-o",
+      "build/pong",
+      "src/Bola.cpp"
+    ],
+    "directory": "/home/pablo/Documentos/PROYECTOS/MiProyectoPong",
+    "file": "/home/pablo/Documentos/PROYECTOS/MiProyectoPong/src/Bola.cpp",
+    "output": "/home/pablo/Documentos/PROYECTOS/MiProyectoPong/build/pong"
+  },
+  {
+    "arguments": [
+      "/usr/bin/g++",
+      "-c",
+      "-std=c++17",
+      "-Wall",
+      "-Wno-missing-braces",
+      "-Iinclude",
+      "-o",
+      "build/pong",
+      "src/main.cpp"
+    ],
+    "directory": "/home/pablo/Documentos/PROYECTOS/MiProyectoPong",
+    "file": "/home/pablo/Documentos/PROYECTOS/MiProyectoPong/src/main.cpp",
+    "output": "/home/pablo/Documentos/PROYECTOS/MiProyectoPong/build/pong"
+  },
+  {
+    "arguments": [
+      "/usr/bin/g++",
+      "-c",
+      "-std=c++17",
+      "-Wall",
+      "-Wno-missing-braces",
+      "-Iinclude",
+      "-o",
+      "build/pong",
+      "src/Raqueta.cpp"
+    ],
+    "directory": "/home/pablo/Documentos/PROYECTOS/MiProyectoPong",
+    "file": "/home/pablo/Documentos/PROYECTOS/MiProyectoPong/src/Raqueta.cpp",
+    "output": "/home/pablo/Documentos/PROYECTOS/MiProyectoPong/build/pong"
+  }
+]
